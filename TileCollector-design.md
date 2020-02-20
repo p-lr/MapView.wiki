@@ -1,4 +1,4 @@
-The core design of `MapView` is the `TileCollector`. This is the component responsible for asynchronously load tiles. It uses Kotlin coroutines, `Channels` and `Flow`.
+The core design of `MapView` is the `TileCollector`. This is the component responsible for asynchronously loading tiles. It uses Kotlin coroutines, `Channels` and `Flow`. It's an implementation of Hoare’s [CSP](https://en.wikipedia.org/wiki/Communicating_sequential_processes) (Communicating Sequential Processes) model.
 
 This is the architecture:
 
